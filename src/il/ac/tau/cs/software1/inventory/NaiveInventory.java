@@ -9,13 +9,15 @@ public class NaiveInventory implements Inventory {
 
 	private static final int INITIAL_CAPACITY = 100;
 
-	private Collectible[] CollArr=new Collectible[INITIAL_CAPACITY];
-	private int count=0;
+	private Collectible[] CollArr;
+	private int count;
 	//       - an array of Collectibles (it may be larger than the number of items actually stored)
 	//       - an int that counts how many items are actually stored
 
 	public NaiveInventory() {
-		// TODO: implement
+	   CollArr=new Collectible[INITIAL_CAPACITY];
+	  	count=0;
+
 	}
 
 	@Override
